@@ -9,6 +9,38 @@
 :root{--green:#168653;--deep:#0d6b41;--mint:#eaf6ef;--ink:#202a35;--muted:#6c7885;--line:#e4e9ed;--bg:#f5f7f8;--white:#fff;--shadow:0 8px 28px rgba(25,49,36,.07)}
 *{box-sizing:border-box}body{margin:0;background:var(--bg);font:15px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--ink)}button,input,select,textarea{font:inherit}button{cursor:pointer}
 .app{min-height:100vh;display:grid;grid-template-columns:220px 1fr}.side{background:#fff;border-right:1px solid var(--line);padding:24px 17px}.brand{display:flex;align-items:center;gap:10px;margin-bottom:32px}.logo{width:38px;height:38px;border-radius:11px;background:var(--green);display:grid;place-items:center;color:white;font-weight:800;font-size:20px}.brand b{display:block}.brand small{display:block;color:var(--muted);font-size:10px;letter-spacing:1px;text-transform:uppercase}.nav{display:block;width:100%;text-align:left;border:0;background:transparent;font-size:12px;color:#778391;padding:10px 12px;border-radius:8px;margin:4px 0}.nav:hover,.nav.active{background:var(--mint);color:var(--deep)}.nav.active{font-weight:700}.side-note{font-size:10px;color:#8b97a2;margin:50px 10px}.main{min-width:0}.top{height:66px;background:white;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;padding:0 30px;color:var(--muted);font-size:12px}.js-state{background:#eaf7ef;color:#256b44;border-radius:30px;padding:5px 9px;font-size:10px;font-weight:700}.content{max-width:1300px;margin:auto;padding:28px 30px 50px}.eyebrow{font-size:11px;letter-spacing:1.3px;color:var(--green);font-weight:800}.head{display:flex;justify-content:space-between;gap:16px;align-items:flex-start;margin:5px 0 18px}.head h1{font-size:27px;line-height:1.2;margin:0 0 7px;letter-spacing:-.7px}.head p{margin:0;color:var(--muted);font-size:13px}.pill{padding:7px 11px;border:1px solid #cde8d7;border-radius:30px;background:#f1faf4;color:#216e48;font-size:11px;font-weight:700}.notice{background:#fff6df;border:1px solid #f0e2bb;color:#725a22;border-radius:10px;padding:12px 15px;font-size:12px;margin-bottom:17px}.notice b{display:block;font-size:13px;margin-bottom:2px}.tabs{display:flex;gap:5px;border-bottom:1px solid var(--line);margin-bottom:18px}.tab{border:0;background:none;padding:11px 15px;color:var(--muted);font-weight:700;font-size:12px;border-bottom:2px solid transparent}.tab.active{color:var(--deep);border-bottom-color:var(--green)}.layout{display:grid;grid-template-columns:320px minmax(0,1fr);gap:18px;align-items:start}.panel{background:white;border:1px solid var(--line);border-radius:13px;box-shadow:var(--shadow);overflow:hidden}.panel-head{padding:16px 18px;border-bottom:1px solid #edf0f2}.panel-head b{display:block;font-size:14px}.panel-head small{font-size:11px;color:var(--muted)}.form{padding:17px 18px}.field{margin-bottom:13px}.field label{display:block;font-size:11px;font-weight:700;color:#52606d;margin-bottom:5px}.field input,.field select,.field textarea{width:100%;border:1px solid #dce3e8;border-radius:8px;padding:10px;font-size:12px;background:white;color:var(--ink)}.field textarea{min-height:68px;resize:vertical}.primary{width:100%;padding:11px;border:0;border-radius:8px;background:var(--green);color:white;font-size:12px;font-weight:800}.primary:hover{background:var(--deep)}button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid #a5d8ba;outline-offset:2px}.message{display:none;padding:10px 11px;margin-top:10px;border-radius:8px;font-size:11px}.message.show{display:block}.message.ok{background:#eef9f1;color:#246a42;border:1px solid #cce8d4}.message.err{background:#fff0f0;color:#9b3030;border:1px solid #f1caca}.small-note{font-size:10px;color:#8d98a3;margin-top:10px}.pipeline{padding:17px}.pipe-head{display:flex;justify-content:space-between;gap:10px;align-items:center;margin-bottom:14px}.pipe-head b{font-size:14px}.pipe-head span{font-size:11px;color:var(--muted)}.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:13px}.stat{border:1px solid #edf0f2;border-radius:9px;padding:10px}.stat small{display:block;color:#83909b;font-size:10px}.stat strong{font-size:21px}.stages{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}.stage{background:#f7f9fa;border:1px solid #edf0f2;border-radius:9px;min-height:220px;padding:9px}.stage-title{display:flex;justify-content:space-between;gap:4px;font-weight:800;color:#566371;font-size:10px;margin-bottom:9px}.count{background:#e7edf0;padding:1px 6px;border-radius:20px}.card{background:white;border:1px solid #e4e9ed;border-radius:8px;padding:9px;margin-bottom:8px}.card b{display:block;font-size:11px}.card small{display:block;color:#8a95a0;font-size:10px;margin-top:2px}.tag{display:inline-block;margin-top:6px;background:#edf5ff;color:#426b9d;border-radius:20px;padding:3px 7px;font-size:9px}.desc{border-top:1px solid #eef0f2;padding-top:7px;margin-top:7px;color:#65717e;font-size:10px}.advance,.record-action{margin-top:8px;background:#fff;border:1px solid #dce5df;color:#41624d;border-radius:7px;padding:7px 8px;font-weight:700;font-size:10px}.advance:hover,.record-action:hover{background:var(--mint)}.empty,.empty-view{border:1px dashed #d9e0e4;border-radius:8px;padding:18px 7px;text-align:center;color:#96a0a9;font-size:10px}.view-toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin:16px 0}.view-toolbar p{margin:0;color:var(--muted);font-size:12px}.mode-chip{background:var(--mint);color:var(--deep);border-radius:30px;padding:6px 10px;font-size:11px;font-weight:700}.record-list{display:grid;gap:10px}.record{display:flex;justify-content:space-between;gap:16px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:10px;padding:14px 16px}.record-main{min-width:0}.record-main b{display:block;font-size:13px}.record-main small{display:block;color:var(--muted);font-size:11px;margin-top:3px}.record-side{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:flex-end}.status-chip{border-radius:30px;background:#f0f3f5;color:#53616d;padding:5px 9px;font-size:10px;font-weight:700}.activity{margin-top:16px;border-top:1px solid #edf0f2;padding-top:12px}.activity b{font-size:12px}.activity-item{padding:7px 0;border-bottom:1px solid #f1f3f4;font-size:10px;color:#677482}.footer{font-size:10px;color:#8c97a1;margin-top:13px}
+
+.top-actions{display:flex;align-items:center;gap:10px}
+.theme-toggle{border:1px solid #cde8d7;border-radius:8px;background:#f1faf4;color:var(--deep);padding:7px 11px;font-size:11px;font-weight:800}
+.theme-toggle:hover{background:var(--mint)}
+.card-actions{display:grid;gap:6px;margin-top:8px}
+.inline-input{width:100%;border:1px solid #dce3e8;border-radius:7px;padding:8px;font:inherit;font-size:10px;background:#fff;color:var(--ink)}
+.inline-input.invalid{border-color:#c54b4b}
+body[data-theme="dark"]{--ink:#e5eee8;--muted:#a6b7ac;--line:#26392d;--bg:#07100b;--white:#0d1911;--shadow:0 8px 28px rgba(0,0,0,.24);color:var(--ink)}
+body[data-theme="dark"] .side,body[data-theme="dark"] .top,body[data-theme="dark"] .panel,body[data-theme="dark"] .record{background:#0d1911;border-color:#26392d;color:#e5eee8}
+body[data-theme="dark"] .nav{color:#a6b7ac}
+body[data-theme="dark"] .nav:hover,body[data-theme="dark"] .nav.active{background:#153b27;color:#b9edcb}
+body[data-theme="dark"] .top{background:#0b160f}
+body[data-theme="dark"] .stage{background:#101d15;border-color:#26392d}
+body[data-theme="dark"] .card{background:#132219;border-color:#2b4434;color:#e5eee8}
+body[data-theme="dark"] .stat,body[data-theme="dark"] .empty,body[data-theme="dark"] .empty-view{background:#101d15;border-color:#26392d}
+body[data-theme="dark"] .field input,body[data-theme="dark"] .field select,body[data-theme="dark"] .field textarea,body[data-theme="dark"] .inline-input{background:#08120c;border-color:#304638;color:#e5eee8}
+body[data-theme="dark"] .tab{color:#a6b7ac}
+body[data-theme="dark"] .tab.active{color:#9fe0b5;border-bottom-color:#168653}
+body[data-theme="dark"] .notice{background:#28220f;border-color:#64522a;color:#ead9a8}
+body[data-theme="dark"] .message.ok{background:#102d1b;border-color:#285a39;color:#bce7c8}
+body[data-theme="dark"] .message.err{background:#351919;border-color:#713333;color:#f0c2c2}
+body[data-theme="dark"] .tag{background:#17344a;color:#b8d8f6}
+body[data-theme="dark"] .status-chip,body[data-theme="dark"] .count{background:#24372b;color:#c8dfcf}
+body[data-theme="dark"] .advance,body[data-theme="dark"] .record-action{background:#102b1b;border-color:#2f6843;color:#bce7c8}
+body[data-theme="dark"] .advance:hover,body[data-theme="dark"] .record-action:hover,body[data-theme="dark"] .theme-toggle:hover{background:#17452a}
+body[data-theme="dark"] .theme-toggle{background:#102b1b;border-color:#2f6843;color:#bce7c8}
+body[data-theme="dark"] .pill,body[data-theme="dark"] .mode-chip{background:#102b1b;border-color:#2f6843;color:#bce7c8}
+body[data-theme="dark"] .activity,body[data-theme="dark"] .activity-item{border-color:#26392d}
+body[data-theme="dark"] .footer,body[data-theme="dark"] .small-note,body[data-theme="dark"] .side-note{color:#91a397}
+body[data-theme="dark"] .js-state{background:#153b27;color:#b9edcb}
+@media(max-width:620px){.top-actions{gap:6px}.theme-toggle{padding:6px 8px}.js-state{font-size:9px}}
+
 @media(max-width:950px){.app{grid-template-columns:180px 1fr}.layout{grid-template-columns:1fr}.stages{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:620px){.app{display:block}.side{display:none}.top{padding:0 15px}.content{padding:20px 14px}.head{display:block}.pill{display:inline-block;margin-top:10px}.stats{grid-template-columns:repeat(2,1fr)}.stages{grid-template-columns:repeat(2,minmax(0,1fr))}.pipeline{padding:12px}.record{display:block}.record-side{justify-content:flex-start;margin-top:8px}}
 </style>
 </head>
@@ -22,110 +54,141 @@
  <div class="side-note">AMBIENTE DEMONSTRATIVO<br>Dados fictícios · Versão 1.4</div>
 </aside>
 <main class="main">
-<header class="top"><span>LeadFlow / <b id="topTitle">Visão do fluxo</b></span><span id="jsState" class="js-state">Carregando interação…</span></header>
+<header class="top"><span>LeadFlow / <b id="topTitle">Visão do fluxo</b></span><div class="top-actions"><button id="themeToggle" class="theme-toggle" type="button" onclick="toggleTheme()">Tema preto</button><span id="jsState" class="js-state">Carregando dados…</span></div></header>
 <section class="content" id="flowView">
- <div class="eyebrow">EXPERIÊNCIA DO CLIENTE</div>
- <div class="head"><div><h1>Solicitações organizadas, sem perder oportunidades.</h1><p>Cadastre um pedido fictício e acompanhe cada etapa do fluxo.</p></div><span class="pill">Demonstração interativa</span></div>
- <div class="notice"><b>Ambiente de demonstração — não conectado a sistemas reais</b>Os dados são fictícios e ficam somente nesta página. Nada é enviado por e-mail ou salvo em uma planilha.</div>
+ <div class="eyebrow">GESTÃO DE OPORTUNIDADES</div>
+ <div class="head"><div><h1>Solicitações organizadas, sem perder oportunidades.</h1><p>Cadastre leads e acompanhe cada etapa do atendimento.</p></div><span class="pill">Gestão local</span></div>
+ <div class="notice"><b>Armazenamento local ativo</b>Os leads ficam salvos neste navegador e separados por operação. Ainda não sincronizam entre dispositivos nem se conectam ao Gmail ou Google Sheets.</div>
  <div class="tabs"><button class="tab active" id="tabImob" type="button" onclick="changeMode('imob')">Imobiliária</button><button class="tab" id="tabCont" type="button" onclick="changeMode('cont')">Contabilidade</button></div>
  <div class="layout">
-  <section class="panel"><div class="panel-head"><b id="formTitle">Simular novo interessado</b><small id="formSubtitle">Preencha o formulário com dados fictícios.</small></div>
+  <section class="panel"><div class="panel-head"><b id="formTitle">Novo lead</b><small id="formSubtitle">Registre uma nova oportunidade.</small></div>
    <div class="form">
     <div class="field"><label for="person">Nome do contato *</label><input id="person" placeholder="Ex.: Marina Costa" maxlength="60"></div>
     <div class="field"><label for="contact">Contato (opcional)</label><input id="contact" placeholder="Ex.: contato fictício" maxlength="60"></div>
     <div class="field"><label id="typeLabel" for="requestType">Tipo de interesse</label><select id="requestType"></select></div>
     <div class="field"><label for="details">Resumo do pedido (opcional)</label><textarea id="details" placeholder="Descreva brevemente a solicitação..."></textarea></div>
-    <button type="button" class="primary" onclick="addLead()">SIMULAR ENTRADA NO FLUXO</button>
+    <button type="button" class="primary" onclick="addLead()">ADICIONAR LEAD</button>
     <div id="formMessage" class="message" role="status" aria-live="polite"></div>
-    <div class="small-note">Digite pelo menos um nome e clique no botão verde. O novo cartão aparecerá na primeira coluna.</div>
+    <div class="small-note">O lead será salvo neste navegador e ficará disponível após recarregar esta página.</div>
    </div>
   </section>
   <section class="panel"><div class="pipeline">
    <div class="pipe-head"><b id="pipelineTitle">Fluxo de atendimento imobiliário</b><span id="totalLabel">0 solicitações fictícias</span></div>
    <div class="stats"><div class="stat"><small>Recebidos</small><strong id="statReceived">0</strong></div><div class="stat"><small>Classificados</small><strong id="statClassified">0</strong></div><div class="stat"><small>Com responsável</small><strong id="statAssigned">0</strong></div><div class="stat"><small>Follow-up</small><strong id="statFollow">0</strong></div></div>
    <div class="stages" id="stages"></div>
-   <div class="activity"><b>Histórico da demonstração</b><div id="activityList"></div></div>
-   <div class="footer">Registros e etapas são simulados localmente. Nenhum lembrete ou mensagem real é enviado.</div>
+   <div class="activity"><b>Histórico de atividades</b><div id="activityList"></div></div>
+   <div class="footer">Os dados ficam neste navegador. O acompanhamento registra uma data, mas ainda não envia notificações.</div>
   </div></section>
  </div>
 </section>
 <section class="content" id="requestsView" hidden>
- <div class="eyebrow">VISÃO GERAL DOS REGISTROS</div><div class="head"><div><h1>Solicitações</h1><p>Pedidos fictícios registrados nesta demonstração.</p></div><span class="mode-chip" id="requestsMode">Imobiliária</span></div>
+ <div class="eyebrow">BASE DE OPORTUNIDADES</div><div class="head"><div><h1>Solicitações</h1><p>Leads registrados nesta operação.</p></div><span class="mode-chip" id="requestsMode">Imobiliária</span></div>
  <div class="view-toolbar"><p id="requestsCount">0 registros nesta demonstração</p><button class="record-action" type="button" onclick="showView('flow')">+ Simular nova solicitação</button></div>
- <div class="record-list" id="requestList"></div><p class="footer">Os registros são fictícios e existem somente durante esta sessão do navegador.</p>
+ <div class="record-list" id="requestList"></div><p class="footer">Os registros ficam salvos localmente neste navegador. Ainda não há banco compartilhado entre usuários.</p>
 </section>
 <section class="content" id="followView" hidden>
- <div class="eyebrow">RETORNOS E PRÓXIMAS AÇÕES</div><div class="head"><div><h1>Acompanhamentos</h1><p>Veja os contatos que chegaram à etapa de lembrete de retorno.</p></div><span class="mode-chip" id="followMode">Imobiliária</span></div>
+ <div class="eyebrow">RETORNOS E PRÓXIMAS AÇÕES</div><div class="head"><div><h1>Acompanhamentos</h1><p>Veja os leads com uma data de próximo contato registrada.</p></div><span class="mode-chip" id="followMode">Imobiliária</span></div>
  <div class="view-toolbar"><p id="followCount">0 acompanhamentos programados</p><button class="record-action" type="button" onclick="showView('flow')">Ir para o fluxo</button></div>
- <div class="record-list" id="followList"></div><p class="footer">Programar um lembrete registra apenas a etapa visualmente; não há notificações reais.</p>
+ <div class="record-list" id="followList"></div><p class="footer">As datas são registradas localmente. Notificações e e-mails automáticos serão integrados em uma próxima etapa.</p>
 </section>
 </main></div>
 <script>
 "use strict";
-var leadMode='imob',leadEntries=[],leadLogs=[],activeView='flow';
-var leadSamples={
- imob:[{name:'Marina Costa',tag:'Compra',status:0,detail:'Aguardando classificação',sample:true},{name:'Paulo Mendes',tag:'Locação',status:1,detail:'Pedido separado por assunto',sample:true},{name:'Camila Rocha',tag:'Visita',status:2,detail:'Encaminhado à equipe comercial',sample:true}],
- cont:[{name:'Rafael Lima',tag:'Abertura',status:0,detail:'Aguardando triagem de documentos',sample:true},{name:'Bianca Alves',tag:'Fiscal',status:1,detail:'Solicitação classificada',sample:true},{name:'Oficina Horizonte',tag:'Folha',status:2,detail:'Encaminhado ao setor responsável',sample:true}]
-};
+var leadMode='imob';
+var leadEntries={imob:[],cont:[]};
+var leadLogs={imob:[],cont:[]};
+var activeView='flow';
+var storageAvailable=true;
+var STORAGE_KEY='leadflow.workspace.v2';
+var THEME_KEY='leadflow.theme.v1';
 var leadOptions={imob:['Comprar imóvel','Alugar imóvel','Anunciar imóvel','Agendar visita','Solicitar avaliação'],cont:['Abertura de empresa','Regularização','Dúvida fiscal','Folha de pagamento','Solicitar orçamento']};
 var leadStages=['NOVO PEDIDO','CLASSIFICADO','RESPONSÁVEL','FOLLOW-UP'];
 function el(id){return document.getElementById(id)}
-function safeText(value){return String(value).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
-function category(value){if(leadMode==='imob')return value.replace(' imóvel','').replace('Solicitar ','').replace('Agendar ','').replace('Comprar','Compra').replace('Alugar','Locação').replace('Anunciar','Anúncio');return value.replace('Solicitar ','').replace(' de empresa','').replace(' de pagamento','').replace('Dúvida fiscal','Fiscal')}
-function allRecords(){return leadSamples[leadMode].concat(leadEntries)}
+function safeText(value){return String(value==null?'':value).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function loadRecords(){
+ try{var raw=localStorage.getItem(STORAGE_KEY);if(!raw)return;var saved=JSON.parse(raw);if(saved&&typeof saved==='object'){['imob','cont'].forEach(function(mode){if(Array.isArray(saved[mode]))leadEntries[mode]=saved[mode].filter(function(item){return item&&typeof item.name==='string'&&Number.isInteger(item.status)&&item.status>=0&&item.status<=3})})}}
+ catch(error){storageAvailable=false}
+}
+function saveRecords(){
+ try{localStorage.setItem(STORAGE_KEY,JSON.stringify(leadEntries));storageAvailable=true;return true}
+ catch(error){storageAvailable=false;return false}
+}
+function applyTheme(theme){
+ var value=theme==='dark'?'dark':'light';document.body.setAttribute('data-theme',value);
+ var button=el('themeToggle');if(button){button.textContent=value==='dark'?'Tema branco':'Tema preto';button.setAttribute('aria-label',value==='dark'?'Mudar para tema branco':'Mudar para tema preto');button.setAttribute('title',value==='dark'?'Mudar para tema branco':'Mudar para tema preto')}
+}
+function toggleTheme(){var next=document.body.getAttribute('data-theme')==='dark'?'light':'dark';applyTheme(next);try{localStorage.setItem(THEME_KEY,next)}catch(error){}}
+function savedTheme(){try{return localStorage.getItem(THEME_KEY)||'light'}catch(error){return 'light'}}
+function category(value){
+ if(leadMode==='imob')return value.replace(' imóvel','').replace('Solicitar ','').replace('Agendar ','').replace('Comprar','Compra').replace('Alugar','Locação').replace('Anunciar','Anúncio');
+ return value.replace('Solicitar ','').replace(' de empresa','').replace(' de pagamento','').replace('Dúvida fiscal','Fiscal');
+}
+function allRecords(){return leadEntries[leadMode]}
 function stageName(status){return leadStages[status]||'ETAPA NÃO DEFINIDA'}
 function modeName(){return leadMode==='imob'?'Imobiliária':'Contabilidade'}
+function formatDate(value){if(!value)return 'Não definido';var parts=String(value).split('-');return parts.length===3?parts[2]+'/'+parts[1]+'/'+parts[0]:String(value)}
 function renderFlow(){
- var all=allRecords(),counts=[0,0,0,0];all.forEach(function(x){counts[x.status]++});
- el('totalLabel').textContent=all.length+' solicitações fictícias';el('statReceived').textContent=all.length;el('statClassified').textContent=counts[1]+counts[2]+counts[3];el('statAssigned').textContent=counts[2]+counts[3];el('statFollow').textContent=counts[3];
+ var all=allRecords(),counts=[0,0,0,0];all.forEach(function(item){counts[item.status]++});
+ el('totalLabel').textContent=all.length+' leads registrados';el('statReceived').textContent=all.length;el('statClassified').textContent=counts[1]+counts[2]+counts[3];el('statAssigned').textContent=counts[2]+counts[3];el('statFollow').textContent=counts[3];
  el('stages').innerHTML=leadStages.map(function(stage,index){
-  var cards=all.map(function(x,n){return Object.assign({},x,{entryIndex:n-leadSamples[leadMode].length})}).filter(function(x){return x.status===index});
-  var inside=cards.map(function(x){
-   var control='';if(x.entryIndex>=0&&x.status<3){var labels=['CLASSIFICAR PEDIDO','ATRIBUIR RESPONSÁVEL','PROGRAMAR LEMBRETE'];control='<button class="advance" type="button" onclick="advanceLead('+x.entryIndex+')">'+labels[x.status]+'</button>'}else if(x.entryIndex>=0){control='<small>Etapas da simulação concluídas.</small>'}
-   return '<article class="card"><b>'+safeText(x.name)+'</b><small>'+safeText(x.when||'Registro de exemplo')+(x.contact?' · '+safeText(x.contact):'')+'</small><span class="tag">'+safeText(x.tag)+'</span><div class="desc">'+safeText(x.detail)+'</div>'+(x.request?'<div class="desc">Pedido: '+safeText(x.request)+'</div>':'')+control+'</article>'
+  var cards=all.map(function(item,n){return Object.assign({},item,{entryIndex:n})}).filter(function(item){return item.status===index});
+  var inside=cards.map(function(item){
+   var control='';
+   if(item.status===0)control='<button class="advance" type="button" onclick="advanceLead('+item.entryIndex+')">CLASSIFICAR PEDIDO</button>';
+   else if(item.status===1)control='<div class="card-actions"><input class="inline-input" id="responsible-'+item.entryIndex+'" maxlength="60" placeholder="Nome do responsável" aria-label="Nome do responsável"><button class="advance" type="button" onclick="assignLead('+item.entryIndex+')">SALVAR RESPONSÁVEL</button></div>';
+   else if(item.status===2)control='<div class="card-actions"><input class="inline-input" id="followup-'+item.entryIndex+'" type="date" aria-label="Data do próximo contato"><button class="advance" type="button" onclick="scheduleFollowUp('+item.entryIndex+')">REGISTRAR PRÓXIMO CONTATO</button></div>';
+   else control='<small>Próximo contato: '+safeText(formatDate(item.followUpDate))+'</small>';
+   return '<article class="card"><b>'+safeText(item.name)+'</b><small>'+safeText(item.createdAt?new Date(item.createdAt).toLocaleString('pt-BR'):'Registro local')+(item.contact?' · '+safeText(item.contact):'')+'</small><span class="tag">'+safeText(item.tag)+'</span><div class="desc">'+safeText(item.detail)+'</div>'+(item.request?'<div class="desc">Pedido: '+safeText(item.request)+'</div>':'')+(item.responsible?'<div class="desc">Responsável: '+safeText(item.responsible)+'</div>':'')+(item.followUpDate?'<div class="desc">Próximo contato: '+safeText(formatDate(item.followUpDate))+'</div>':'')+control+'</article>';
   }).join('');
-  return '<div class="stage"><div class="stage-title">'+stage+' <span class="count">'+cards.length+'</span></div>'+(inside||'<div class="empty">Nenhum registro nesta etapa</div>')+'</div>'
+  return '<div class="stage"><div class="stage-title">'+stage+' <span class="count">'+cards.length+'</span></div>'+(inside||'<div class="empty">Nenhum lead nesta etapa</div>')+'</div>';
  }).join('');
- var recent=leadLogs.slice().reverse().concat(['Demonstração pronta para receber um pedido.']);el('activityList').innerHTML=recent.slice(0,6).map(function(x){return '<div class="activity-item">'+safeText(x)+'</div>'}).join('')
+ var recent=leadLogs[leadMode].slice().reverse().concat(['Nenhuma atividade registrada ainda.']);el('activityList').innerHTML=recent.slice(0,6).map(function(value){return '<div class="activity-item">'+safeText(value)+'</div>'}).join('');
 }
 function renderRequests(){
- var records=allRecords();el('requestsMode').textContent=modeName();el('requestsCount').textContent=records.length+' solicitações nesta demonstração';
- var html=records.map(function(item){
-  var details=item.request||item.detail||'Sem resumo adicional',source=item.sample?'Registro fictício':'Novo registro desta sessão';
-  return '<article class="record"><div class="record-main"><b>'+safeText(item.name)+'</b><small>'+safeText(item.tag)+' · '+safeText(source)+(item.contact?' · '+safeText(item.contact):'')+'</small><small>'+safeText(details)+'</small></div><div class="record-side"><span class="status-chip">'+safeText(stageName(item.status))+'</span>'+(item.sample?'':'<button class="record-action" type="button" onclick="showView(\'flow\')">Ver no fluxo</button>')+'</div></article>'
- }).join('');
- el('requestList').innerHTML=html||'<div class="empty-view"><b>Nenhuma solicitação ainda</b>Use Visão do fluxo para criar um registro fictício.</div>'
+ var records=allRecords();el('requestsMode').textContent=modeName();el('requestsCount').textContent=records.length+' leads nesta operação';
+ var html=records.map(function(item){var details=item.request||item.detail||'Sem resumo adicional';return '<article class="record"><div class="record-main"><b>'+safeText(item.name)+'</b><small>'+safeText(item.tag)+' · '+safeText(item.createdAt?new Date(item.createdAt).toLocaleString('pt-BR'):'Registro local')+(item.contact?' · '+safeText(item.contact):'')+'</small><small>'+safeText(details)+'</small>'+(item.responsible?'<small>Responsável: '+safeText(item.responsible)+'</small>':'')+(item.followUpDate?'<small>Próximo contato: '+safeText(formatDate(item.followUpDate))+'</small>':'')+'</div><div class="record-side"><span class="status-chip">'+safeText(stageName(item.status))+'</span><button class="record-action" type="button" onclick="showView(\'flow\')">Ver no fluxo</button></div></article>'}).join('');
+ el('requestList').innerHTML=html||'<div class="empty-view"><b>Nenhum lead cadastrado</b>Use Visão do fluxo para adicionar a primeira oportunidade.</div>';
 }
 function renderFollow(){
- var records=allRecords().filter(function(item){return item.status===3});el('followMode').textContent=modeName();el('followCount').textContent=records.length+' acompanhamentos na etapa de follow-up';
- var html=records.map(function(item){return '<article class="record"><div class="record-main"><b>'+safeText(item.name)+'</b><small>'+safeText(item.tag)+(item.contact?' · '+safeText(item.contact):'')+'</small><small>'+safeText(item.request||item.detail||'Lembrete programado na simulação')+'</small></div><div class="record-side"><span class="status-chip">LEMBRETE SIMULADO</span><button class="record-action" type="button" onclick="showView(\'flow\')">Ver no fluxo</button></div></article>'}).join('');
- el('followList').innerHTML=html||'<div class="empty-view"><b>Nenhum acompanhamento programado</b>Crie um pedido e avance até “Programar lembrete”.</div>'
+ var records=allRecords().filter(function(item){return item.status===3});el('followMode').textContent=modeName();el('followCount').textContent=records.length+' próximos contatos registrados';
+ var html=records.map(function(item){return '<article class="record"><div class="record-main"><b>'+safeText(item.name)+'</b><small>'+safeText(item.tag)+(item.contact?' · '+safeText(item.contact):'')+'</small><small>Próximo contato: '+safeText(formatDate(item.followUpDate))+'</small>'+(item.responsible?'<small>Responsável: '+safeText(item.responsible)+'</small>':'')+(item.request?'<small>'+safeText(item.request)+'</small>':'')+'</div><div class="record-side"><span class="status-chip">FOLLOW-UP</span><button class="record-action" type="button" onclick="showView(\'flow\')">Ver no fluxo</button></div></article>'}).join('');
+ el('followList').innerHTML=html||'<div class="empty-view"><b>Nenhum próximo contato registrado</b>Avance um lead no fluxo e informe a data do próximo contato.</div>';
 }
+function refreshViews(){renderFlow();if(activeView==='requests')renderRequests();if(activeView==='follow')renderFollow()}
 function showView(view){
  var views={flow:'flowView',requests:'requestsView',follow:'followView'},navs={flow:'navFlow',requests:'navRequests',follow:'navFollow'},titles={flow:'Visão do fluxo',requests:'Solicitações',follow:'Acompanhamentos'};
  if(!views[view])return;activeView=view;
- Object.keys(views).forEach(function(k){el(views[k]).hidden=k!==view;el(navs[k]).classList.toggle('active',k===view);if(k===view)el(navs[k]).setAttribute('aria-current','page');else el(navs[k]).removeAttribute('aria-current')});
- el('topTitle').textContent=titles[view];if(view==='requests')renderRequests();if(view==='follow')renderFollow()
+ Object.keys(views).forEach(function(key){el(views[key]).hidden=key!==view;el(navs[key]).classList.toggle('active',key===view);if(key===view)el(navs[key]).setAttribute('aria-current','page');else el(navs[key]).removeAttribute('aria-current')});
+ el('topTitle').textContent=titles[view];if(view==='requests')renderRequests();if(view==='follow')renderFollow();
 }
 function changeMode(mode){
- if(mode!=='imob'&&mode!=='cont')return;leadMode=mode;leadEntries=[];leadLogs=[];
+ if(mode!=='imob'&&mode!=='cont')return;leadMode=mode;
  el('tabImob').classList.toggle('active',mode==='imob');el('tabCont').classList.toggle('active',mode==='cont');
- el('formTitle').textContent=mode==='imob'?'Simular novo interessado':'Simular nova solicitação de cliente';el('formSubtitle').textContent=mode==='imob'?'Preencha o formulário com dados fictícios.':'Use dados fictícios para visualizar o atendimento contábil.';
+ el('formTitle').textContent=mode==='imob'?'Novo lead imobiliário':'Novo lead contábil';el('formSubtitle').textContent=mode==='imob'?'Registre um novo interessado ou pedido.':'Registre uma nova solicitação de cliente.';
  el('pipelineTitle').textContent=mode==='imob'?'Fluxo de atendimento imobiliário':'Fluxo de atendimento contábil';el('typeLabel').textContent=mode==='imob'?'Tipo de interesse':'Tipo de solicitação';
- el('requestType').innerHTML=leadOptions[mode].map(function(x){return '<option>'+safeText(x)+'</option>'}).join('');el('formMessage').className='message';el('person').value='';el('contact').value='';el('details').value='';renderFlow();if(activeView==='requests')renderRequests();if(activeView==='follow')renderFollow()
+ el('requestType').innerHTML=leadOptions[mode].map(function(value){return '<option>'+safeText(value)+'</option>'}).join('');el('formMessage').className='message';el('person').value='';el('contact').value='';el('details').value='';refreshViews();
 }
 function addLead(){
- var name=el('person').value.trim(),msg=el('formMessage');if(!name){msg.textContent='Digite um nome no campo “Nome do contato” antes de simular.';msg.className='message show err';el('person').focus();return}
+ var name=el('person').value.trim(),msg=el('formMessage');
+ if(!name){msg.textContent='Informe o nome do contato para cadastrar o lead.';msg.className='message show err';el('person').focus();return}
  var type=el('requestType').value,contact=el('contact').value.trim(),request=el('details').value.trim();
- leadEntries.push({name:name,tag:category(type),status:0,detail:'Novo pedido · aguardando classificação',when:'Agora',contact:contact,request:request});leadLogs.unshift('Novo pedido recebido: '+name+'.');
- el('person').value='';el('contact').value='';el('details').value='';msg.textContent='Funcionou! '+name+' foi adicionado à coluna NOVO PEDIDO.';msg.className='message show ok';renderFlow();if(activeView==='requests')renderRequests();if(activeView==='follow')renderFollow()
+ var item={id:'lead-'+Date.now()+'-'+Math.random().toString(36).slice(2,8),name:name,tag:category(type),status:0,detail:'Novo lead cadastrado · aguardando classificação',createdAt:new Date().toISOString(),contact:contact,request:request,responsible:'',followUpDate:''};
+ leadEntries[leadMode].unshift(item);leadLogs[leadMode].unshift('Novo lead cadastrado: '+name+'.');var saved=saveRecords();
+ el('person').value='';el('contact').value='';el('details').value='';msg.textContent=saved?name+' foi cadastrado e salvo neste navegador.':name+' foi adicionado nesta sessão, mas o navegador não permitiu salvar os dados.';msg.className='message show '+(saved?'ok':'err');refreshViews();
 }
-function advanceLead(index){
- var item=leadEntries[index];if(!item||item.status>=3)return;
- var steps=[['Classificado por tipo de solicitação.','Pedido classificado · aguardando responsável'],['Responsável definido para a solicitação.','Encaminhado ao responsável · aguardando lembrete'],['Lembrete de retorno programado na simulação.','Lembrete simulado programado']];
- var step=steps[item.status];item.status++;item.detail=step[1];leadLogs.unshift(item.name+': '+step[0]);renderFlow();if(activeView==='requests')renderRequests();if(activeView==='follow')renderFollow()
+function advanceLead(index){var item=leadEntries[leadMode][index];if(!item||item.status!==0)return;item.status=1;item.detail='Pedido classificado · aguardando definição do responsável';leadLogs[leadMode].unshift(item.name+': pedido classificado.');saveRecords();refreshViews()}
+function assignLead(index){
+ var item=leadEntries[leadMode][index],field=el('responsible-'+index);if(!item||item.status!==1||!field)return;var responsible=field.value.trim();
+ if(!responsible){field.classList.add('invalid');field.placeholder='Informe o responsável para continuar';field.focus();return}
+ item.responsible=responsible;item.status=2;item.detail='Responsável definido · aguardando próximo contato';leadLogs[leadMode].unshift(item.name+': responsável definido ('+responsible+').');saveRecords();refreshViews();
 }
-changeMode('imob');renderFlow();renderRequests();renderFollow();el('jsState').textContent='Interação carregada';
+function scheduleFollowUp(index){
+ var item=leadEntries[leadMode][index],field=el('followup-'+index);if(!item||item.status!==2||!field)return;
+ if(!field.value){field.classList.add('invalid');field.focus();return}
+ item.followUpDate=field.value;item.status=3;item.detail='Próximo contato registrado para '+formatDate(field.value);leadLogs[leadMode].unshift(item.name+': próximo contato registrado para '+formatDate(field.value)+'.');saveRecords();refreshViews();
+}
+loadRecords();applyTheme(savedTheme());changeMode('imob');renderRequests();renderFollow();el('jsState').textContent=storageAvailable?'Dados locais prontos':'Armazenamento local indisponível';
+
 </script>
 </body>
 </html>
