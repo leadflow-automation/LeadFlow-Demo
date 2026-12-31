@@ -106,12 +106,26 @@ var leadStages=['NOVO PEDIDO','CLASSIFICADO','RESPONSÁVEL','FOLLOW-UP'];
 function el(id){return document.getElementById(id)}
 function safeText(value){return String(value==null?'':value).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function loadRecords(){
- try{var raw=localStorage.getItem(STORAGE_KEY);if(!raw)return;var saved=JSON.parse(raw);if(saved&&typeof saved==='object'){['imob','cont'].forEach(function(mode){if(Array.isArray(saved[mode]))leadEntries[mode]=saved[mode].filter(function(item){return item&&typeof item.name==='string'&&Number.isInteger(item.status)&&item.status>=0&&item.status<=3})})}}
- catch(error){storageAvailable=false}
+ try{
+  var raw=localStorage.getItem(STORAGE_KEY);
+  if(!raw)return;
+  var saved=JSON.parse(raw);
+  if(saved&&typeof saved==='object'){
+   var leadData=saved.leads&&typeof saved.leads==='object'?saved.leads:saved;
+   var logData=saved.logs&&typeof saved.logs==='object'?saved.logs:{};
+   ['imob','cont'].forEach(function(mode){
+    if(Array.isArray(leadData[mode]))leadEntries[mode]=leadData[mode].filter(function(item){return item&&typeof item.name==='string'&&Number.isInteger(item.status)&&item.status>=0&&item.status<=3});
+    if(Array.isArray(logData[mode]))leadLogs[mode]=logData[mode].filter(function(line){return typeof line==='string'}).slice(0,200);
+   });
+  }
+ }catch(error){storageAvailable=false}
 }
 function saveRecords(){
- try{localStorage.setItem(STORAGE_KEY,JSON.stringify(leadEntries));storageAvailable=true;return true}
- catch(error){storageAvailable=false;return false}
+ try{
+  localStorage.setItem(STORAGE_KEY,JSON.stringify({leads:leadEntries,logs:leadLogs}));
+  storageAvailable=true;
+  return true;
+ }catch(error){storageAvailable=false;return false}
 }
 function applyTheme(theme){
  var value=theme==='dark'?'dark':'light';document.body.setAttribute('data-theme',value);
